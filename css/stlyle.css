@@ -1,0 +1,80 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .navbar {
+            background-color: blueviolet;
+            height: 80px;
+        }
+        .navbar img{
+            width: 100px;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(to right, #0d6efd, white);
+            color: white;
+            padding: 50px 0;
+        }
+
+        .hero img {
+            width: 320px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        .hero span {
+            color: yellowgreen;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0d6efd;
+            font-weight: bold;
+        }
+        .card{
+            background-color: greenyellow;
+            cursor: alias;  
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+            background-color: greenyellow;
+            cursor: alias;
+        }
+
+        footer {
+            background: linear-gradient(to right, #0d6efd, white);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        footer span{
+            color: black;
+            font-size: bolder;
+        }
+        span{
+            text-align: center;
+            color: blue;
+            font-weight: bolder;
+        }
